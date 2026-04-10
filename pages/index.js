@@ -6,7 +6,7 @@
 // * https://www.senecapolytechnic.ca/about/policies/academic-integrity-policy.html
 // * 
 // * Name: Mengling Zhang Student ID: 117654244  Date: April 10, 2026
-// Vercel App (Deployed) Link: 
+// Vercel App (Deployed) Link: https://assignment3-one-ruby.vercel.app
 
 
 import { useForm } from 'react-hook-form';
